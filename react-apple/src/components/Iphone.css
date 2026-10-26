@@ -1,0 +1,73 @@
+.iphone-page {
+  padding: 100px 0 60px;
+  background: #f5f5f7;
+  min-height: 80vh;
+}
+
+.iphone-page-header h1 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.iphone-page-header p {
+  font-size: 21px;
+  color: #6e6e73;
+  margin-bottom: 40px;
+}
+
+.iphone-card-wrap {
+  margin-bottom: 30px;
+}
+
+.iphone-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 40px 20px 20px;
+  height: 100%;
+}
+
+.iphone-name {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.iphone-brief {
+  font-size: 17px;
+  color: #1d1d1f;
+  margin-bottom: 8px;
+}
+
+.iphone-price {
+  font-size: 14px;
+  color: #6e6e73;
+  margin-bottom: 14px;
+}
+
+.iphone-links {
+  margin-bottom: 24px;
+}
+
+.iphone-links .learn-more {
+  color: #0066cc;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.iphone-links .learn-more:hover {
+  text-decoration: underline;
+}
+
+.iphone-img-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  min-height: 220px;
+}
+
+.iphone-img {
+  max-width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+}

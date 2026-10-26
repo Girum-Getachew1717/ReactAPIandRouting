@@ -1,0 +1,52 @@
+[
+  {
+    "product_id": 1,
+    "product_url": "iphone-16-pro",
+    "product_name": "iPhone 16 Pro",
+    "product_img": "https://www.apple.com/v/iphone/home/bw/images/overview/select/iphone_16pro__erw9al38h0ya_large_2x.png",
+    "Starting_price": "From $999",
+    "Price_range": "$999 - $1499",
+    "product_brief_description": "The ultimate iPhone.",
+    "product_description": "iPhone 16 Pro. Built for Apple Intelligence. Featuring a Camera Control button, A18 Pro chip, and a stunning titanium design."
+  },
+  {
+    "product_id": 2,
+    "product_url": "iphone-16",
+    "product_name": "iPhone 16",
+    "product_img": "https://www.apple.com/v/iphone/home/bw/images/overview/select/iphone_16__c5bvbgca9m82_large_2x.png",
+    "Starting_price": "From $799",
+    "Price_range": "$799 - $1099",
+    "product_brief_description": "A total powerhouse.",
+    "product_description": "iPhone 16. Built for Apple Intelligence. A18 chip, Camera Control, and a brilliant Super Retina XDR display."
+  },
+  {
+    "product_id": 3,
+    "product_url": "iphone-15",
+    "product_name": "iPhone 15",
+    "product_img": "https://www.apple.com/v/iphone/home/bw/images/overview/select/iphone_15__buuf5y5bxwia_large_2x.png",
+    "Starting_price": "From $699",
+    "Price_range": "$699 - $899",
+    "product_brief_description": "As amazing as ever.",
+    "product_description": "iPhone 15. Dynamic Island, a 48MP Main camera, and USB-C — all in a colorful durable design."
+  },
+  {
+    "product_id": 4,
+    "product_url": "iphone-14",
+    "product_name": "iPhone 14",
+    "product_img": "https://www.apple.com/v/iphone/home/bw/images/overview/select/iphone_14__cjgvgyn9cquu_large_2x.png",
+    "Starting_price": "From $599",
+    "Price_range": "$599 - $799",
+    "product_brief_description": "Wonderfull.",
+    "product_description": "iPhone 14. A bright, beautiful display. Crash Detection. And a two-day battery life."
+  },
+  {
+    "product_id": 5,
+    "product_url": "iphone-se",
+    "product_name": "iPhone SE",
+    "product_img": "https://www.apple.com/v/iphone/home/bw/images/overview/select/iphone_se__er4hyxk0wauq_large_2x.png",
+    "Starting_price": "From $429",
+    "Price_range": "$429 - $579",
+    "product_brief_description": "Serious power. Serious value.",
+    "product_description": "iPhone SE. A powerful chip in an iconic design. Home button and Touch ID. Great camera and battery life."
+  }
+]

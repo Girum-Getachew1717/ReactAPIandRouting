@@ -1,0 +1,10 @@
+﻿.DS_Store
+._*
+.vscode/
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+*.log
+npm-debug.log*
